@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>House of Flavor | Wingstop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__wing">&#9135;</span> WINGSTOP
+    </div>
+    <ul class="nav__links">
+      <li><a href="#flavors">Flavors</a></li>
+      <li><a href="#culture">Culture</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#order" class="nav__cta">Order Now</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__particles" id="particles"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Welcome to the</p>
+      <h1 class="hero__title">
+        <span class="hero__title-house">HOUSE</span>
+        <span class="hero__title-of">OF</span>
+        <span class="hero__title-flavor">FLAVOR</span>
+      </h1>
+      <p class="hero__tagline">BRING THE FLAVOR</p>
+      <div class="hero__cta-group">
+        <a href="#flavors" class="btn btn--primary">Explore Flavors</a>
+        <a href="#experience" class="btn btn--ghost">Our Experience</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- FLAVOR WALL -->
+  <section class="flavors" id="flavors">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">15 Signature Flavors</p>
+        <h2 class="section-title">THE FLAVOR WALL</h2>
+        <p class="section-sub">Pick your heat. Own your vibe.</p>
+      </div>
+
+      <div class="flavor-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="mild">Mild</button>
+        <button class="filter-btn" data-filter="medium">Medium</button>
+        <button class="filter-btn" data-filter="hot">Hot</button>
+        <button class="filter-btn" data-filter="extra-hot">Extra Hot</button>
+      </div>
+
+      <div class="flavor-grid" id="flavorGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FLAVOR MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal__close" id="modalClose">&times;</button>
+      <div class="modal__accent" id="modalAccent"></div>
+      <div class="modal__body">
+        <p class="modal__heat" id="modalHeat"></p>
+        <h3 class="modal__name" id="modalName"></h3>
+        <p class="modal__desc" id="modalDesc"></p>
+        <div class="modal__heat-meter">
+          <span class="modal__heat-label">Heat Level</span>
+          <div class="modal__heat-bar">
+            <div class="modal__heat-fill" id="modalHeatFill"></div>
+          </div>
+        </div>
+        <a href="#order" class="btn btn--primary modal__order" id="modalOverlayLink">Order This Flavor</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CULTURE SECTION -->
+  <section class="culture" id="culture">
+    <div class="culture__inner">
+      <div class="culture__text">
+        <p class="section-eyebrow">More Than Wings</p>
+        <h2 class="section-title">WHERE FLAVOR<br/>MEETS CULTURE</h2>
+        <p class="culture__body">
+          House of Flavor isn't just a restaurant — it's a movement. From the
+          courts to the streets, Wingstop brings the energy, the taste, and the
+          culture together under one roof. We celebrate the bold, the
+          creative, and the fearless.
+        </p>
+        <div class="culture__stats">
+          <div class="culture__stat">
+            <span class="culture__stat-num" data-target="15">0</span>
+            <span class="culture__stat-label">Signature Flavors</span>
+          </div>
+          <div class="culture__stat">
+            <span class="culture__stat-num" data-target="1500">0</span>
+            <span class="culture__stat-label">Locations</span>
+          </div>
+          <div class="culture__stat">
+            <span class="culture__stat-num" data-target="30">0</span>
+            <span class="culture__stat-label">Years of Flavor</span>
+          </div>
+        </div>
+      </div>
+      <div class="culture__visual">
+        <div class="culture__court">
+          <div class="court__lines">
+            <div class="court__center-circle"></div>
+            <div class="court__three-point"></div>
+            <div class="court__paint"></div>
+            <div class="court__backboard"></div>
+          </div>
+          <div class="court__overlay-text">FLAVOR</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">The Vibe</p>
+        <h2 class="section-title">THE EXPERIENCE</h2>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-card exp-card--large">
+          <div class="exp-card__icon">&#127859;</div>
+          <h3>Flavor Bar</h3>
+          <p>Explore all 15 signature flavors side by side. Mix, match, and discover your new obsession.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card__icon">&#127925;</div>
+          <h3>Live Culture</h3>
+          <p>Music, art, and sport collide in every House of Flavor location.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card__icon">&#127944;</div>
+          <h3>The Court</h3>
+          <p>Streetball energy. Hoop culture. One court, endless flavor.</p>
+        </div>
+        <div class="exp-card exp-card--wide">
+          <div class="exp-card__icon">&#127758;</div>
+          <h3>Global Locations</h3>
+          <p>From Milano to the US, House of Flavor is taking over the world — one wing at a time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER CTA -->
+  <section class="order" id="order">
+    <div class="order__bg-text" aria-hidden="true">FLAVOR</div>
+    <div class="order__content">
+      <h2 class="order__title">READY TO<br/><span>BRING THE FLAVOR?</span></h2>
+      <p class="order__sub">Find your nearest House of Flavor and taste what you've been missing.</p>
+      <div class="order__cta-group">
+        <a href="#" class="btn btn--primary btn--xl">Order Now</a>
+        <a href="#" class="btn btn--ghost btn--xl">Find a Location</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">WINGSTOP</span>
+        <p class="footer__tagline">BRING THE FLAVOR</p>
+      </div>
+      <div class="footer__links">
+        <a href="#">Menu</a>
+        <a href="#">Locations</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Wingstop. House of Flavor. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
